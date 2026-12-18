@@ -430,10 +430,13 @@ Specification](https://adobe-type-tools.github.io/font-tech-notes/pdfs/5176.CFF.
 - [Google Fonts Knowledge](https://fonts.google.com/knowledge) - Guides to typography, choosing typefaces, and using variable fonts.
 - [Variable Fonts](https://v-fonts.com/) - Interactive catalog for exploring variable typefaces and their axes.
 - [Typewolf](https://www.typewolf.com/) - Typography examples, font identification, and pairing ideas.
+- [Fontshare](https://www.fontshare.com/) - Free quality fonts.
+
 
 ## Fonts
 - [The Gilbert Font](https://github.com/Fontself/TypeWithPride) - OpenType-SVG font named after Gilbert Baker, the creator of the rainbow flag.
 - [Nanofont](https://github.com/bramstein/nanofont) - Nano font for testing font format support (TrueType, WOFF, WOFF2).
+
 - [FiraSystemFontReplacement](https://github.com/jenskutilek/FiraSystemFontReplacement) - Modified version of the Fira Sans fonts to replace the default system font on macOS 10.10 and 10.11.
 - [SansBullshitSans Font](https://github.com/RoelN/SansBullshitSans) - Every buzzword will be replaced by a Comic Sans-styled censorship bar.
 - [Blackout](https://github.com/RoelN/Blackout) - One font to blackout them all.
