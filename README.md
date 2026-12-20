@@ -432,7 +432,6 @@ Specification](https://adobe-type-tools.github.io/font-tech-notes/pdfs/5176.CFF.
 - [Typewolf](https://www.typewolf.com/) - Typography examples, font identification, and pairing ideas.
 - [Fontshare](https://www.fontshare.com/) - Free quality fonts.
 
-
 ## Fonts
 - [The Gilbert Font](https://github.com/Fontself/TypeWithPride) - OpenType-SVG font named after Gilbert Baker, the creator of the rainbow flag.
 - [Nanofont](https://github.com/bramstein/nanofont) - Nano font for testing font format support (TrueType, WOFF, WOFF2).
